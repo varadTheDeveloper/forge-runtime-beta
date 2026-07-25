@@ -1,0 +1,17 @@
+SOURCES += [
+    "forge-core/memory/detail/AllocationBackend.cpp",
+      "forge.cpp",
+]
+
+USE_LIBS += [
+    "static:js",
+]
+
+DEFINES["EXPORT_JS_API"] = True
+
+LOCAL_INCLUDES += [
+    "!..",
+    "..",
+]
+
+Program("forge")
